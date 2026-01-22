@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EFECFF;
+}
+
+h1 {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 50px;
+    color: #374151;
+}
+ span {
+    color:#6851FF ;
+}
+
+#papa {
+    width: 1140px;
+    height: 900px;
+    margin: 0px auto;
+    display: grid;
+    grid-template: repeat(14, 1fr) /repeat(12, 1fr);
+    gap: 15px;
+    padding: 10px;
+    overflow: hidden;
+}
+
+
+
+.children1 {
+    grid-area: 4/1/7/5;
+    background: url("./assets/hiringmine-img1.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+.children1:hover {
+     transform: scale(1.1);
+}
+
+.children2 {
+    grid-area: 2/5/5/8;
+    background: url("./assets/hiringmine-img2.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+.children2:hover {
+     transform: scale(1.1);
+}
+
+.children3 {
+    grid-area: 1/8/5/12;
+    background: url("./assets/hiringmine-img3.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+.children3:hover {
+     transform: scale(1.1);
+}
+
+.children4 {
+    grid-area: 7/1/10/5;
+    background: url("./assets/hiringmine-img4.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children4:hover {
+     transform: scale(1.1);
+}
+
+.children5 {
+    grid-area: 5/5/10/10;
+    background: url("./assets/hiringmine-img5.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children5:hover {
+     transform: scale(1.1);
+}
+
+.children6 {
+    grid-area: 5/10/7/14;
+    background: url("./assets/hiringmine-img6.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children6:hover {
+     transform: scale(1.1);
+}
+
+.children7 {
+    grid-area: 10/3/14/7;
+    background: url("./assets/hiringmine-img7.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children7:hover {
+     transform: scale(1.1);
+}
+
+.children8 {
+    grid-area: 7/10/12/14;
+    background: url("./assets/hiringmine-img8.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children8:hover {
+     transform: scale(1.1);
+}
+
+.children9 {
+    grid-area: 10/7/14/10;
+    background: url("./assets/hiringmine-img9.jpg");
+    background-size: cover;
+    background-position: center;
+     height: 100%;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    border-radius: 10px;
+    transition: all 1s;
+    transform: scale(1);
+}
+
+.children9:hover {
+     transform: scale(1.1);
+}
